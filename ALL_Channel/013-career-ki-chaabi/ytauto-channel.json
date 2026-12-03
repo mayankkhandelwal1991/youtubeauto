@@ -1,0 +1,52 @@
+{
+  "title": "Career Ki Chaabi",
+  "niche": "motivation",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "career-ki-chaabi",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@CareerKiChaabi"
+  },
+  "metadata": {
+    "description_footer": "Naukri mein aage badhne ke seedhe tips.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Professional email kaise likhein",
+      "Meeting mein confidently kaise bolein",
+      "Promotion ke liye 3 aadatein",
+      "Boss se feedback kaise maangein",
+      "Time management ka 2-minute rule"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Career Ki Chaabi. Naukri mein aage badhne ke seedhe tips.",
+    "target_seconds": 40
+  }
+}

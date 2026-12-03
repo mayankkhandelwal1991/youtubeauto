@@ -1,0 +1,52 @@
+{
+  "title": "Sepia Cinema Club",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "sepia-cinema-club",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "20:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@SepiaCinemaClub"
+  },
+  "metadata": {
+    "description_footer": "The golden age of film, in 60 seconds.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The first films ever shown",
+      "How sound came to cinema",
+      "The first colour films",
+      "Charlie Chaplin's silent era",
+      "Why early films were black and white"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Sepia Cinema Club. The golden age of film, in 60 seconds.",
+    "target_seconds": 40
+  }
+}

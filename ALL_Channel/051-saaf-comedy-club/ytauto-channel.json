@@ -1,0 +1,52 @@
+{
+  "title": "Saaf Comedy Club",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "saaf-comedy-club",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "13:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@SaafComedyClub"
+  },
+  "metadata": {
+    "description_footer": "Funny for the whole family.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Why we press the lift button twice",
+      "Phone at 1 percent",
+      "The never-ending \"terms and conditions\"",
+      "Grocery shopping without a list",
+      "Alarms and snooze"
+    ],
+    "extra_instructions": "Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Saaf Comedy Club. Funny for the whole family.",
+    "target_seconds": 40
+  }
+}

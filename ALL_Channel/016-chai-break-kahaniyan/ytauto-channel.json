@@ -1,0 +1,52 @@
+{
+  "title": "Chai Break Kahaniyan",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "chai-break-kahaniyan",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ChaiBreakKahaniyan"
+  },
+  "metadata": {
+    "description_footer": "Office ki chhoti-chhoti kahaniyan.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Naya joiner aur purana dost",
+      "Galat email jo sabko chala gaya",
+      "Team lunch ka bill",
+      "Wo project jo last minute bacha",
+      "Retirement ke din ki speech"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Chai Break Kahaniyan. Office ki chhoti-chhoti kahaniyan.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Why Wala Science",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "why-wala-science",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@WhyWalaScience"
+  },
+  "metadata": {
+    "description_footer": "Science questions, answered simply.",
+    "hashtags": [
+      "#shorts",
+      "#education",
+      "#study"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Why the sky is blue",
+      "Why we have seasons",
+      "How rainbows form",
+      "Why ice floats",
+      "How plants make food"
+    ],
+    "extra_instructions": "Channel: Why Wala Science. Science questions, answered simply.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Exam Tips Daily",
+  "niche": "motivation",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "exam-tips-daily",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "20:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ExamTipsDaily"
+  },
+  "metadata": {
+    "description_footer": "Study smarter for every exam.",
+    "hashtags": [
+      "#shorts",
+      "#education",
+      "#study"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The Pomodoro technique",
+      "Active recall",
+      "Make a revision timetable",
+      "What to do the night before",
+      "Managing exam stress"
+    ],
+    "extra_instructions": "Channel: Exam Tips Daily. Study smarter for every exam.",
+    "target_seconds": 40
+  }
+}

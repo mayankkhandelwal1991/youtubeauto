@@ -1,0 +1,52 @@
+{
+  "title": "Habit Haldi",
+  "niche": "motivation",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "habit-haldi",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "19:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HabitHaldi"
+  },
+  "metadata": {
+    "description_footer": "Small habits for a healthier life.",
+    "hashtags": [
+      "#shorts",
+      "#health",
+      "#fitness"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Why walking after meals helps",
+      "Drink water through the day",
+      "Screen breaks for your eyes",
+      "Stretch every hour",
+      "Morning sunlight"
+    ],
+    "extra_instructions": "Well-established, general advice only. Not medical advice; suggest seeing a doctor for problems. Channel: Habit Haldi. Small habits for a healthier life.",
+    "target_seconds": 40
+  }
+}

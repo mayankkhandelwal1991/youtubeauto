@@ -1,0 +1,52 @@
+{
+  "title": "School Wale Din",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "school-wale-din",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@SchoolWaleDin"
+  },
+  "metadata": {
+    "description_footer": "School ki yaadein, mazaak ke saath.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Homework bhool gaye",
+      "Exam se ek raat pehle",
+      "Back bencher ki duniya",
+      "Tiffin share karna",
+      "Last bell ki khushi"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: School Wale Din. School ki yaadein, mazaak ke saath.",
+    "target_seconds": 40
+  }
+}

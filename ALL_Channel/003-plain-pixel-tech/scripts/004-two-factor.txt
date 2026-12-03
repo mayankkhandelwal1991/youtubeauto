@@ -1,0 +1,20 @@
+Title: Turn on two-factor authentication
+Tags: 2fa, security, passwords, tech tips
+Thumbnail: TURN THIS ON
+Description:
+Two-factor authentication stops most account break-ins, even if your password leaks.
+---
+Protect your accounts
+One setting protects your accounts even if someone steals your password.
+
+Two-factor authentication
+It is called two-factor authentication, or 2FA.
+
+A second check
+When you log in, you also need a code from your phone or an app.
+
+Turn it on
+Turn it on for email, banking and social media first. Look in your account security settings.
+
+Follow for more tips!
+Follow for a tech tip every day.

@@ -1,0 +1,44 @@
+{
+  "title": "Sochne Wali Science",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "sochne-wali-science",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "20:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@SochneWaliScience"
+  },
+  "metadata": {
+    "description_footer": "How your brain works, and how to use it better.",
+    "hashtags": [
+      "#shorts",
+      "#psychology",
+      "#brain"
+    ]
+  },
+  "script": {
+    "provider": "folder",
+    "folder": "/var/www/html/mayank/MK/YouTubeAuto/ALL_Channel/009-sochne-wali-science/scripts"
+  }
+}

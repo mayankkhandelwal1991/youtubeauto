@@ -1,0 +1,52 @@
+{
+  "title": "Kathamrit Shorts",
+  "niche": "history",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "kathamrit-shorts",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@KathamritShorts"
+  },
+  "metadata": {
+    "description_footer": "Puranon ki kathayein, sammaan ke saath.",
+    "hashtags": [
+      "#shorts",
+      "#india",
+      "#culture"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Ganesh ji aur pradakshina",
+      "Eklavya ki kahani",
+      "Hanuman ji aur sanjeevani",
+      "Bhagirath aur Ganga",
+      "Dhruv taara"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Tell the story respectfully, as it is traditionally told. Do not mock any belief. Channel: Kathamrit Shorts. Puranon ki kathayein, sammaan ke saath.",
+    "target_seconds": 40
+  }
+}

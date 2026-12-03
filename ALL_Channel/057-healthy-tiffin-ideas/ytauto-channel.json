@@ -1,0 +1,47 @@
+{
+  "title": "Healthy Tiffin Ideas",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "healthy-tiffin-ideas",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HealthyTiffinIdeas"
+  },
+  "metadata": {
+    "description_footer": "Healthy lunch box ideas every day.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Paneer wrap",
+      "Vegetable upma",
+      "Sprouts salad",
+      "Stuffed paratha",
+      "Fruit box ideas"
+    ],
+    "extra_instructions": "Channel: Healthy Tiffin Ideas. Healthy lunch box ideas every day.",
+    "target_seconds": 40
+  }
+}

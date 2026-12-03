@@ -1,0 +1,52 @@
+{
+  "title": "Dakshin Reel Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "dakshin-reel-facts",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "19:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@DakshinReelFacts"
+  },
+  "metadata": {
+    "description_footer": "Facts about Tamil, Telugu, Malayalam and Kannada films.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The first Telugu talkie",
+      "Kollywood, Tollywood: where the names come from",
+      "How dubbing works",
+      "Famous South Indian studios",
+      "Why South films are released in many languages"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Dakshin Reel Facts. Facts about Tamil, Telugu, Malayalam and Kannada films.",
+    "target_seconds": 40
+  }
+}

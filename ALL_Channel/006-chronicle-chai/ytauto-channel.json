@@ -1,0 +1,44 @@
+{
+  "title": "Chronicle Chai",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "chronicle-chai",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "16:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ChronicleChai"
+  },
+  "metadata": {
+    "description_footer": "Amazing true stories from history, in 60 seconds.",
+    "hashtags": [
+      "#shorts",
+      "#history",
+      "#historyfacts"
+    ]
+  },
+  "script": {
+    "provider": "folder",
+    "folder": "/var/www/html/mayank/MK/YouTubeAuto/ALL_Channel/006-chronicle-chai/scripts"
+  }
+}

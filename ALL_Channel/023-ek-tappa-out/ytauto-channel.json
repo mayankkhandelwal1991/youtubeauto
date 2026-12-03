@@ -1,0 +1,52 @@
+{
+  "title": "Ek Tappa Out",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "ek-tappa-out",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@EkTappaOut"
+  },
+  "metadata": {
+    "description_footer": "Gully cricket ki mazedaar duniya.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Bat jiska, batting uski",
+      "Ball padosi ke ghar mein",
+      "One tip one hand rule",
+      "Wo dost jo kabhi out nahi hota",
+      "Shaam ko mummy ki awaaz"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Ek Tappa Out. Gully cricket ki mazedaar duniya.",
+    "target_seconds": 40
+  }
+}

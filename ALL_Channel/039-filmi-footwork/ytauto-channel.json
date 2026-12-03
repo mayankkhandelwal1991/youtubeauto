@@ -1,0 +1,47 @@
+{
+  "title": "Filmi Footwork",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "filmi-footwork",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@FilmiFootwork"
+  },
+  "metadata": {
+    "description_footer": "Easy Bollywood moves you can learn at home.",
+    "hashtags": [
+      "#shorts",
+      "#dance",
+      "#dancetutorial"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Hand gestures in Bollywood dance",
+      "Thumka step",
+      "Bhangra-style shoulder move",
+      "Easy party combo",
+      "Expressions while dancing"
+    ],
+    "extra_instructions": "Channel: Filmi Footwork. Easy Bollywood moves you can learn at home.",
+    "target_seconds": 40
+  }
+}

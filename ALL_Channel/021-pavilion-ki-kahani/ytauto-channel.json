@@ -1,0 +1,52 @@
+{
+  "title": "Pavilion Ki Kahani",
+  "niche": "history",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "pavilion-ki-kahani",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "21:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@PavilionKiKahani"
+  },
+  "metadata": {
+    "description_footer": "Cricket ke itihaas ki kahaniyan.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "1983 World Cup ki kahani",
+      "Pehla Test match kab hua",
+      "Cricket India kaise aaya",
+      "Pehla ODI match kyun khela gaya",
+      "T20 cricket ka janam"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Pavilion Ki Kahani. Cricket ke itihaas ki kahaniyan.",
+    "target_seconds": 40
+  }
+}

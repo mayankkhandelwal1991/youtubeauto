@@ -1,0 +1,52 @@
+{
+  "title": "Thali Trivia",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "thali-trivia",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "20:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ThaliTrivia"
+  },
+  "metadata": {
+    "description_footer": "Fun facts about Indian food.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Where chillies came from",
+      "The story of the samosa",
+      "Why turmeric is yellow",
+      "How many kinds of rice",
+      "The history of chai in India"
+    ],
+    "extra_instructions": "Channel: Thali Trivia. Fun facts about Indian food.",
+    "target_seconds": 40
+  }
+}

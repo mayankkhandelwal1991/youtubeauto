@@ -1,0 +1,52 @@
+{
+  "title": "Cabin Ki Gupshup",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "cabin-ki-gupshup",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@CabinKiGupshup"
+  },
+  "metadata": {
+    "description_footer": "Office life ki baatein, chai ke saath.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Jab boss bole \"quick call\"",
+      "Monday morning ki meeting",
+      "Deadline kal hai, kaam aaj shuru",
+      "Office ka wo dost jo sab jaanta hai",
+      "Leave maangne ke 5 tareeke"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Cabin Ki Gupshup. Office life ki baatein, chai ke saath.",
+    "target_seconds": 40
+  }
+}

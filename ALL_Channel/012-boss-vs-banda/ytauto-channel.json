@@ -1,0 +1,52 @@
+{
+  "title": "Boss Vs Banda",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "boss-vs-banda",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@BossVsBanda"
+  },
+  "metadata": {
+    "description_footer": "Boss aur employee ki roz ki takkar.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Boss ka \"5 minute ka kaam\"",
+      "Weekend pe office ka message",
+      "Appraisal se pehle vs baad",
+      "Work from home mein camera on",
+      "Naya intern pehle din"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Boss Vs Banda. Boss aur employee ki roz ki takkar.",
+    "target_seconds": 40
+  }
+}

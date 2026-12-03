@@ -1,0 +1,52 @@
+{
+  "title": "Gopuram Gyaan",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "gopuram-gyaan",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GopuramGyaan"
+  },
+  "metadata": {
+    "description_footer": "India's great temples and their history.",
+    "hashtags": [
+      "#shorts",
+      "#india",
+      "#culture"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Brihadeeswarar temple",
+      "Konark Sun Temple",
+      "Khajuraho",
+      "Temple architecture styles",
+      "Meenakshi temple"
+    ],
+    "extra_instructions": "Tell the story respectfully, as it is traditionally told. Do not mock any belief. Channel: Gopuram Gyaan. India's great temples and their history.",
+    "target_seconds": 40
+  }
+}

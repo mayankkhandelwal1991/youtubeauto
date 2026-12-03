@@ -1,0 +1,52 @@
+{
+  "title": "Neend Nagri",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "neend-nagri",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "21:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@NeendNagri"
+  },
+  "metadata": {
+    "description_footer": "Sleep better, one tip a night.",
+    "hashtags": [
+      "#shorts",
+      "#health",
+      "#fitness"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Why we dream",
+      "Same time to bed every day",
+      "Screens before bed",
+      "Caffeine and sleep",
+      "Ideal bedroom temperature"
+    ],
+    "extra_instructions": "Well-established, general advice only. Not medical advice; suggest seeing a doctor for problems. Channel: Neend Nagri. Sleep better, one tip a night.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Nukkad Food Kisse",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "nukkad-food-kisse",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@NukkadFoodKisse"
+  },
+  "metadata": {
+    "description_footer": "The stories behind India's street food.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The story of vada pav",
+      "Pani puri's many names",
+      "How momos came to India",
+      "Chaat explained",
+      "Kathi roll's history"
+    ],
+    "extra_instructions": "Channel: Nukkad Food Kisse. The stories behind India's street food.",
+    "target_seconds": 40
+  }
+}

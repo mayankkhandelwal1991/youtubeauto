@@ -1,0 +1,52 @@
+{
+  "title": "Gearbox Gupshup",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "gearbox-gupshup",
+  "upload": {
+    "privacy": "public",
+    "category_id": "2"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GearboxGupshup"
+  },
+  "metadata": {
+    "description_footer": "One car fact every day.",
+    "hashtags": [
+      "#shorts",
+      "#cars",
+      "#carfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "How an engine works",
+      "ABS explained",
+      "Why tyres have treads",
+      "Electric vs petrol car",
+      "When to change engine oil"
+    ],
+    "extra_instructions": "Channel: Gearbox Gupshup. One car fact every day.",
+    "target_seconds": 40
+  }
+}

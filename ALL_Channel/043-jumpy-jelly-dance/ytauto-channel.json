@@ -1,0 +1,47 @@
+{
+  "title": "Jumpy Jelly Dance",
+  "niche": "kids_education",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "jumpy-jelly-dance",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27",
+    "made_for_kids": true
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@JumpyJellyDance"
+  },
+  "metadata": {
+    "description_footer": "Fun dancing for little ones.",
+    "hashtags": [
+      "#kidslearning",
+      "#kids"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Dance like animals",
+      "Freeze dance game",
+      "Clap and stomp",
+      "Shake your hands",
+      "Slow and fast dance"
+    ],
+    "extra_instructions": "Channel: Jumpy Jelly Dance. Fun dancing for little ones.",
+    "target_seconds": 40
+  }
+}

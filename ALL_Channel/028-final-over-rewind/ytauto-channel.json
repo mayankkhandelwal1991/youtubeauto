@@ -1,0 +1,52 @@
+{
+  "title": "Final Over Rewind",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "final-over-rewind",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@FinalOverRewind"
+  },
+  "metadata": {
+    "description_footer": "Great moments from cricket World Cups.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The first World Cup in 1975",
+      "The first T20 World Cup in 2007",
+      "Famous World Cup finals",
+      "Upsets in World Cup history",
+      "How the World Cup trophy looks"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Final Over Rewind. Great moments from cricket World Cups.",
+    "target_seconds": 40
+  }
+}

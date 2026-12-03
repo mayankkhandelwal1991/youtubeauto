@@ -1,0 +1,52 @@
+{
+  "title": "Hasgulla Jokes",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "hasgulla-jokes",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HasgullaJokes"
+  },
+  "metadata": {
+    "description_footer": "Roz ek desi joke.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Teacher-student wala joke",
+      "Doctor aur patient",
+      "Dost ki party",
+      "Exam ka result",
+      "Mummy ka gussa"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Hasgulla Jokes. Roz ek desi joke.",
+    "target_seconds": 40
+  }
+}

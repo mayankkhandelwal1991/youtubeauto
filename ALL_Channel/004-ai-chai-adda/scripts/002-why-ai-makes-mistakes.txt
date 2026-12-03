@@ -1,0 +1,20 @@
+Title: Why AI sometimes makes things up
+Tags: ai, hallucination, chatbot, ai safety
+Thumbnail: AI CAN BE WRONG
+Description:
+AI can write confident answers that are wrong. Here is why, and what to do.
+---
+Why does AI make things up?
+Sometimes an AI chatbot gives an answer that sounds sure, but is wrong.
+
+It writes what sounds right
+It produces text that fits the pattern, and that is not always the truth.
+
+Called a hallucination
+People call this a hallucination.
+
+Check what matters
+For health, money, law or anything important, check with a trusted source.
+
+Follow for more AI tips!
+Follow for an AI tip every day.

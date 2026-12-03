@@ -1,0 +1,52 @@
+{
+  "title": "Darbar Ke Kisse",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "darbar-ke-kisse",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "19:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@DarbarKeKisse"
+  },
+  "metadata": {
+    "description_footer": "Birbal ki chaturai ke kisse.",
+    "hashtags": [
+      "#shorts",
+      "#kahani",
+      "#stories"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Sabse bada kaun",
+      "Kitne kauwe",
+      "Birbal ki khichdi",
+      "Aadha inaam",
+      "Ulti ganga"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Tell one short complete story with a clear ending. Channel: Darbar Ke Kisse. Birbal ki chaturai ke kisse.",
+    "target_seconds": 40
+  }
+}

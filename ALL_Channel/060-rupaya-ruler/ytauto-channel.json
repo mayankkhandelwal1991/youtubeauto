@@ -1,0 +1,52 @@
+{
+  "title": "Rupaya Ruler",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "rupaya-ruler",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@RupayaRuler"
+  },
+  "metadata": {
+    "description_footer": "Paise ki baatein, aasaan bhasha mein.",
+    "hashtags": [
+      "#shorts",
+      "#money",
+      "#personalfinance"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Compound interest kya hai",
+      "50-30-20 budget rule",
+      "Emergency fund kyun zaroori",
+      "Savings vs current account",
+      "UPI safe kaise rakhein"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. General education only, not investment or tax advice. Say rules can change. Channel: Rupaya Ruler. Paise ki baatein, aasaan bhasha mein.",
+    "target_seconds": 40
+  }
+}

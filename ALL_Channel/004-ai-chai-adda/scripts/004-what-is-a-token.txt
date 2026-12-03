@@ -1,0 +1,20 @@
+Title: What is a token in AI?
+Tags: ai, tokens, llm, how ai works
+Thumbnail: WHAT IS A TOKEN?
+Description:
+AI models do not read words the way we do. They read tokens.
+---
+What is a token?
+You may hear that an AI has a limit of so many tokens. What is a token?
+
+Pieces of text
+AI language models break text into small pieces called tokens.
+
+Not always a word
+A token can be a whole word, part of a word, or a punctuation mark.
+
+Why it matters
+Limits and prices for AI tools are often counted in tokens.
+
+Follow for more AI!
+Follow to understand AI, one minute a day.

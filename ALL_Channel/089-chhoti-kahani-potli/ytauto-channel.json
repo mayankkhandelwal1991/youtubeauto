@@ -1,0 +1,52 @@
+{
+  "title": "Chhoti Kahani Potli",
+  "niche": "kids_education",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "chhoti-kahani-potli",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27",
+    "made_for_kids": true
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "16:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ChhotiKahaniPotli"
+  },
+  "metadata": {
+    "description_footer": "Chhote bachchon ke liye pyaari kahaniyan.",
+    "hashtags": [
+      "#kidslearning",
+      "#kids"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Pyaasa kauwa",
+      "Kachhua aur khargosh",
+      "Sher aur choohaa",
+      "Lalchi kutta",
+      "Chiti aur tidda"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Tell one short complete story with a clear ending. Channel: Chhoti Kahani Potli. Chhote bachchon ke liye pyaari kahaniyan.",
+    "target_seconds": 40
+  }
+}

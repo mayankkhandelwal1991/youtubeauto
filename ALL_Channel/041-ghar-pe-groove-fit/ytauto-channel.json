@@ -1,0 +1,47 @@
+{
+  "title": "Ghar Pe Groove Fit",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "ghar-pe-groove-fit",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GharPeGrooveFit"
+  },
+  "metadata": {
+    "description_footer": "Dance your way fit at home.",
+    "hashtags": [
+      "#shorts",
+      "#dance",
+      "#dancetutorial"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "5-minute dance warm-up",
+      "Low-impact dance cardio",
+      "Dance workout for beginners",
+      "Cool-down stretch",
+      "Dance break at work"
+    ],
+    "extra_instructions": "Channel: Ghar Pe Groove Fit. Dance your way fit at home.",
+    "target_seconds": 40
+  }
+}

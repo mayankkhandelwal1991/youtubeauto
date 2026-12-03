@@ -1,0 +1,52 @@
+{
+  "title": "Mystery Ka Minute",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "mystery-ka-minute",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@MysteryKaMinute"
+  },
+  "metadata": {
+    "description_footer": "Mysteries nobody has solved yet.",
+    "hashtags": [
+      "#shorts",
+      "#mystery",
+      "#facts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The Voynich manuscript",
+      "The Roanoke colony",
+      "Easter Island statues",
+      "The Antikythera mechanism",
+      "Roopkund lake"
+    ],
+    "extra_instructions": "Channel: Mystery Ka Minute. Mysteries nobody has solved yet.",
+    "target_seconds": 40
+  }
+}

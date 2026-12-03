@@ -1,0 +1,52 @@
+{
+  "title": "Reel Ke Peeche",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "reel-ke-peeche",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "17:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ReelKePeeche"
+  },
+  "metadata": {
+    "description_footer": "What happened behind the camera.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "How green screens work",
+      "What a Foley artist does",
+      "Why films use 24 frames a second",
+      "What a film director actually does",
+      "How movie sound is recorded"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Reel Ke Peeche. What happened behind the camera.",
+    "target_seconds": 40
+  }
+}

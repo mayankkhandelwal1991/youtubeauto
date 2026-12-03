@@ -1,0 +1,52 @@
+{
+  "title": "Popcorn Plan Aaj",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "popcorn-plan-aaj",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@PopcornPlanAaj"
+  },
+  "metadata": {
+    "description_footer": "Aaj kya dekhein? Hum batayenge.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Family ke saath dekhne layak filmon ke type",
+      "Thriller pasand hai to kya dekhein",
+      "Feel-good movie night ideas",
+      "Bina spoiler review kaise dekhein",
+      "Movie night setup tips"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Popcorn Plan Aaj. Aaj kya dekhein? Hum batayenge.",
+    "target_seconds": 40
+  }
+}

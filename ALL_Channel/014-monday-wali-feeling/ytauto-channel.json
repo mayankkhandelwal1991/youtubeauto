@@ -1,0 +1,52 @@
+{
+  "title": "Monday Wali Feeling",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "monday-wali-feeling",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@MondayWaliFeeling"
+  },
+  "metadata": {
+    "description_footer": "Har working insaan ki relatable baatein.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Sunday raat ki tension",
+      "Office jaate waqt traffic",
+      "Lunch break ka intezaar",
+      "Friday shaam ka mood",
+      "Salary aane wala din"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Monday Wali Feeling. Har working insaan ki relatable baatein.",
+    "target_seconds": 40
+  }
+}

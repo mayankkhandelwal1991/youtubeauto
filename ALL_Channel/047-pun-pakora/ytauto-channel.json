@@ -1,0 +1,52 @@
+{
+  "title": "Pun Pakora",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "pun-pakora",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@PunPakora"
+  },
+  "metadata": {
+    "description_footer": "One terrible pun a day.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Food puns",
+      "Animal puns",
+      "Science puns",
+      "Job puns",
+      "Weather puns"
+    ],
+    "extra_instructions": "Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Pun Pakora. One terrible pun a day.",
+    "target_seconds": 40
+  }
+}

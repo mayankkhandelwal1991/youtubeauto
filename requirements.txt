@@ -1,0 +1,8 @@
+requests>=2.25
+websocket-client>=1.0          # kidsquiz renderer (Chrome DevTools)
+Pillow>=8.2                    # slides
+anthropic>=0.72                # AI scripts (0.72 is the last release for Python 3.8)
+backports.zoneinfo; python_version < "3.9"
+tzdata
+# optional voices:
+# gTTS

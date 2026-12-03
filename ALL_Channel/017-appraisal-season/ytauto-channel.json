@@ -1,0 +1,52 @@
+{
+  "title": "Appraisal Season",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "appraisal-season",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "16:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@AppraisalSeason"
+  },
+  "metadata": {
+    "description_footer": "Hike, rating aur umeedein.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Self-review mein kya likhein",
+      "Rating 3 ka matlab",
+      "Hike letter khulne se pehle",
+      "Manager ka \"next year pakka\"",
+      "Appraisal ke baad resume update"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Appraisal Season. Hike, rating aur umeedein.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "GK Ka Gola",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "gk-ka-gola",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "19:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GKKaGola"
+  },
+  "metadata": {
+    "description_footer": "Roz ek GK quiz.",
+    "hashtags": [
+      "#shorts",
+      "#education",
+      "#study"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "India ki sabse lambi nadi",
+      "Rashtriya pratik",
+      "Sabse bada grah",
+      "Bharat ke rajya",
+      "Vitamin ke srot"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Channel: GK Ka Gola. Roz ek GK quiz.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Cartridge Kahaniyan",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "cartridge-kahaniyan",
+  "upload": {
+    "privacy": "public",
+    "category_id": "20"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "16:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@CartridgeKahaniyan"
+  },
+  "metadata": {
+    "description_footer": "The classic era of video games.",
+    "hashtags": [
+      "#shorts",
+      "#gaming",
+      "#gamer"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The golden age of arcades",
+      "Why cartridges were used",
+      "The first handheld consoles",
+      "8-bit explained",
+      "How video game music was made"
+    ],
+    "extra_instructions": "Channel: Cartridge Kahaniyan. The classic era of video games.",
+    "target_seconds": 40
+  }
+}

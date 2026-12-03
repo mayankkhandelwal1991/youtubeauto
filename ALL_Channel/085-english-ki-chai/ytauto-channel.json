@@ -1,0 +1,52 @@
+{
+  "title": "English Ki Chai",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "english-ki-chai",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@EnglishKiChai"
+  },
+  "metadata": {
+    "description_footer": "Roz English bolna seekhein.",
+    "hashtags": [
+      "#shorts",
+      "#english",
+      "#learnenglish"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Introduce yourself in English",
+      "Office mein polite English",
+      "\"I am agree\" galti kyun hai",
+      "Phone par English",
+      "Restaurant mein order karna"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Channel: English Ki Chai. Roz English bolna seekhein.",
+    "target_seconds": 40
+  }
+}

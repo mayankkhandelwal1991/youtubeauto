@@ -1,0 +1,52 @@
+{
+  "title": "Strange Places Earth",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "strange-places-earth",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@StrangePlacesEarth"
+  },
+  "metadata": {
+    "description_footer": "The strangest places on our planet.",
+    "hashtags": [
+      "#shorts",
+      "#mystery",
+      "#facts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Lake Hillier's pink water",
+      "Glowing bioluminescent beaches",
+      "Salar de Uyuni",
+      "Door to Hell crater",
+      "Socotra island"
+    ],
+    "extra_instructions": "Channel: Strange Places Earth. The strangest places on our planet.",
+    "target_seconds": 40
+  }
+}

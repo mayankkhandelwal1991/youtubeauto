@@ -1,0 +1,52 @@
+{
+  "title": "Chai Lovers Club",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "chai-lovers-club",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ChaiLoversClub"
+  },
+  "metadata": {
+    "description_footer": "Everything about chai.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "How tea came to India",
+      "Masala chai spices",
+      "Why tea turns dark",
+      "Cutting chai explained",
+      "Green tea vs black tea"
+    ],
+    "extra_instructions": "Channel: Chai Lovers Club. Everything about chai.",
+    "target_seconds": 40
+  }
+}

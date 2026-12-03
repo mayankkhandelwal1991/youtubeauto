@@ -1,0 +1,52 @@
+{
+  "title": "Howzat Quiz",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "howzat-quiz",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HowzatQuiz"
+  },
+  "metadata": {
+    "description_footer": "Test your cricket knowledge every day.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Guess the format",
+      "Which country won the first World Cup",
+      "How many players in a team",
+      "Name the fielding position",
+      "What does a duck mean"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Howzat Quiz. Test your cricket knowledge every day.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,20 @@
+Title: How AI makes pictures
+Tags: ai images, diffusion, how ai works, ai art
+Thumbnail: HOW AI DRAWS
+Description:
+Many AI image tools start with random noise and clean it up step by step.
+---
+How does AI draw?
+How does an AI turn a sentence into a picture?
+
+Start with noise
+Many image tools start with an image of pure random noise, like TV static.
+
+Clean it step by step
+Then they remove the noise bit by bit, guided by your words.
+
+Learned from examples
+They learned how to do this from a huge number of images with captions.
+
+Follow for more AI!
+Follow to understand AI, one minute a day.

@@ -1,0 +1,52 @@
+{
+  "title": "Phrase Pitara",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "phrase-pitara",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@PhrasePitara"
+  },
+  "metadata": {
+    "description_footer": "English idioms and what they really mean.",
+    "hashtags": [
+      "#shorts",
+      "#english",
+      "#learnenglish"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Break the ice",
+      "Once in a blue moon",
+      "Bite the bullet",
+      "Hit the nail on the head",
+      "Under the weather"
+    ],
+    "extra_instructions": "Channel: Phrase Pitara. English idioms and what they really mean.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Vocab Vitamin",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "vocab-vitamin",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@VocabVitamin"
+  },
+  "metadata": {
+    "description_footer": "Learn one new English word every day.",
+    "hashtags": [
+      "#shorts",
+      "#english",
+      "#learnenglish"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Serendipity",
+      "Meticulous",
+      "Ambiguous",
+      "Resilient",
+      "Procrastinate"
+    ],
+    "extra_instructions": "Channel: Vocab Vitamin. Learn one new English word every day.",
+    "target_seconds": 40
+  }
+}

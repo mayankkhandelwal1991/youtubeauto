@@ -1,0 +1,20 @@
+Title: Why restarting fixes so many problems
+Tags: restart, troubleshooting, computer, phone
+Thumbnail: WHY RESTART WORKS
+Description:
+A restart clears memory and stuck programs so everything starts fresh.
+---
+Why does restarting work?
+Turn it off and on again. Why does that fix so many problems?
+
+Memory gets messy
+While a device runs, apps fill up memory and some get stuck.
+
+A fresh start
+A restart clears the memory and starts every program again from a clean state.
+
+Try it first
+So when something acts strange, a restart is a great first step.
+
+Follow for more!
+Follow for a tech tip every day.

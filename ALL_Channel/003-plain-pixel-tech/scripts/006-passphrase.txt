@@ -1,0 +1,20 @@
+Title: Make a strong password you can remember
+Tags: passwords, security, passphrase, tech tips
+Thumbnail: STRONG PASSWORDS
+Description:
+A long passphrase is easier to remember and harder to crack.
+---
+A strong password
+Here is how to make a password that is strong and easy to remember.
+
+Use a passphrase
+Join four or more random words, like: purple, tiger, window, rain.
+
+Length wins
+Long passwords are much harder to crack than short complicated ones.
+
+One per account
+Never reuse the same password. A password manager can remember them for you.
+
+Follow for more tips!
+Follow for a tech tip every day.

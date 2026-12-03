@@ -1,0 +1,52 @@
+{
+  "title": "Grammar in 60",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "grammar-in-60",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "13:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GrammarIn60"
+  },
+  "metadata": {
+    "description_footer": "English grammar, one rule a minute.",
+    "hashtags": [
+      "#shorts",
+      "#english",
+      "#learnenglish"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "A vs an",
+      "Since vs for",
+      "Present perfect explained",
+      "In, on, at",
+      "Their, there, they're"
+    ],
+    "extra_instructions": "Channel: Grammar in 60. English grammar, one rule a minute.",
+    "target_seconds": 40
+  }
+}

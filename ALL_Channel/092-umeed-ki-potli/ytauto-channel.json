@@ -1,0 +1,52 @@
+{
+  "title": "Umeed Ki Potli",
+  "niche": "motivation",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "umeed-ki-potli",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "20:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@UmeedKiPotli"
+  },
+  "metadata": {
+    "description_footer": "Himmat dene wali kahaniyan.",
+    "hashtags": [
+      "#shorts",
+      "#kahani",
+      "#stories"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Hathi aur rassi",
+      "Do mendhak",
+      "Patthar todne wala",
+      "Baaz ki udaan",
+      "Kumhaar aur mitti"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Tell one short complete story with a clear ending. Channel: Umeed Ki Potli. Himmat dene wali kahaniyan.",
+    "target_seconds": 40
+  }
+}

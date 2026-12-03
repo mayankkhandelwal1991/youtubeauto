@@ -1,0 +1,52 @@
+{
+  "title": "Laptop Aur Lungi",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "laptop-aur-lungi",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "17:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@LaptopAurLungi"
+  },
+  "metadata": {
+    "description_footer": "Ghar se kaam, ghar wale saath.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Mute bhool gaye",
+      "Meeting ke beech doorbell",
+      "Mummy ka sawaal \"kaam kya karte ho\"",
+      "WFH desk setup tips",
+      "Laptop band karne ka sahi time"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Laptop Aur Lungi. Ghar se kaam, ghar wale saath.",
+    "target_seconds": 40
+  }
+}

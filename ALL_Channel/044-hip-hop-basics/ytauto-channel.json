@@ -1,0 +1,47 @@
+{
+  "title": "Hip Hop Basics",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "hip-hop-basics",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HipHopBasics"
+  },
+  "metadata": {
+    "description_footer": "Hip hop dance from zero.",
+    "hashtags": [
+      "#shorts",
+      "#dance",
+      "#dancetutorial"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The bounce",
+      "The rock",
+      "Basic two-step",
+      "Arm waves",
+      "Freestyle tips"
+    ],
+    "extra_instructions": "Channel: Hip Hop Basics. Hip hop dance from zero.",
+    "target_seconds": 40
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Hisaab Hacks",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "hisaab-hacks",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "21:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@HisaabHacks"
+  },
+  "metadata": {
+    "description_footer": "One maths shortcut a day.",
+    "hashtags": [
+      "#shorts",
+      "#education",
+      "#study"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Multiply by 11 trick",
+      "Square numbers ending in 5",
+      "Quick percentages",
+      "Divisibility rules",
+      "Multiply by 9 on fingers"
+    ],
+    "extra_instructions": "Channel: Hisaab Hacks. One maths shortcut a day.",
+    "target_seconds": 40
+  }
+}

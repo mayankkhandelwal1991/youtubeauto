@@ -1,0 +1,52 @@
+{
+  "title": "Classical Dance Stories",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "classical-dance-stories",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ClassicalDanceStories"
+  },
+  "metadata": {
+    "description_footer": "The stories behind India's classical dances.",
+    "hashtags": [
+      "#shorts",
+      "#dance",
+      "#dancetutorial"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Bharatanatyam in one minute",
+      "What Kathak means",
+      "Odissi and the temples of Odisha",
+      "What a mudra is",
+      "How many classical dances India recognises"
+    ],
+    "extra_instructions": "Channel: Classical Dance Stories. The stories behind India's classical dances.",
+    "target_seconds": 40
+  }
+}

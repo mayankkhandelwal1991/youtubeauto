@@ -1,0 +1,52 @@
+{
+  "title": "Kharcha Control",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "kharcha-control",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@KharchaControl"
+  },
+  "metadata": {
+    "description_footer": "Budgeting tips that actually work.",
+    "hashtags": [
+      "#shorts",
+      "#money",
+      "#personalfinance"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The 50/30/20 rule",
+      "Track spending in one week",
+      "Why minimum payments cost more",
+      "Needs vs wants",
+      "Saving with automatic transfers"
+    ],
+    "extra_instructions": "General education only, not investment or tax advice. Say rules can change. Channel: Kharcha Control. Budgeting tips that actually work.",
+    "target_seconds": 40
+  }
+}

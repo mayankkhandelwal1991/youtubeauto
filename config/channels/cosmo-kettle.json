@@ -1,0 +1,44 @@
+{
+  "title": "Cosmo Kettle",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "cosmo-kettle",
+  "upload": {
+    "privacy": "public",
+    "category_id": "28"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@CosmoKettle"
+  },
+  "metadata": {
+    "description_footer": "Space, planets and the universe, explained in 60 seconds.",
+    "hashtags": [
+      "#shorts",
+      "#space",
+      "#universe"
+    ]
+  },
+  "script": {
+    "provider": "folder",
+    "folder": "/var/www/html/mayank/MK/YouTubeAuto/ALL_Channel/002-cosmo-kettle/scripts"
+  }
+}

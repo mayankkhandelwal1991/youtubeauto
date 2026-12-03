@@ -1,0 +1,52 @@
+{
+  "title": "India Travel Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "india-travel-facts",
+  "upload": {
+    "privacy": "public",
+    "category_id": "19"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@IndiaTravelFacts"
+  },
+  "metadata": {
+    "description_footer": "Amazing facts about India's places.",
+    "hashtags": [
+      "#shorts",
+      "#travel",
+      "#india"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "India's highest motorable roads",
+      "The Thar desert",
+      "Kerala's backwaters",
+      "The forts of Rajasthan",
+      "Living root bridges of Meghalaya"
+    ],
+    "extra_instructions": "Channel: India Travel Facts. Amazing facts about India's places.",
+    "target_seconds": 40
+  }
+}

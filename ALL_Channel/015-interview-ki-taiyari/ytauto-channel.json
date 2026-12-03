@@ -1,0 +1,52 @@
+{
+  "title": "Interview Ki Taiyari",
+  "niche": "motivation",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "interview-ki-taiyari",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "13:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@InterviewKiTaiyari"
+  },
+  "metadata": {
+    "description_footer": "Job interview crack karne ke tips.",
+    "hashtags": [
+      "#shorts",
+      "#officecomedy",
+      "#officelife"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "\"Tell me about yourself\" ka jawab",
+      "Resume ki 5 galtiyan",
+      "Salary expectation kaise bolein",
+      "Weakness wale sawaal ka jawab",
+      "Interview ke baad follow-up"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Light, relatable workplace humour. No real companies or people, nothing mean or offensive. Channel: Interview Ki Taiyari. Job interview crack karne ke tips.",
+    "target_seconds": 40
+  }
+}

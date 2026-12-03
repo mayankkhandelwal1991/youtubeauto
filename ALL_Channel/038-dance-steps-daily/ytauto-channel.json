@@ -1,0 +1,47 @@
+{
+  "title": "Dance Steps Daily",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "dance-steps-daily",
+  "upload": {
+    "privacy": "public",
+    "category_id": "24"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@DanceStepsDaily"
+  },
+  "metadata": {
+    "description_footer": "Learn one dance step every day.",
+    "hashtags": [
+      "#shorts",
+      "#dance",
+      "#dancetutorial"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Basic step-touch",
+      "The grapevine",
+      "Body roll basics",
+      "Simple 8-count combo",
+      "How to count music for dance"
+    ],
+    "extra_instructions": "Channel: Dance Steps Daily. Learn one dance step every day.",
+    "target_seconds": 40
+  }
+}

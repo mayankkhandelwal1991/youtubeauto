@@ -1,0 +1,18 @@
+{
+  "title": "My Own Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "client_secret",
+  "upload": {"privacy": "public"},
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [{"days": "daily", "time": "18:00"}],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "script": {"provider": "folder", "folder": ""},
+  "voice": {"engine": "espeak", "voice": "en-us", "speed": 1.0},
+  "metadata": {"hashtags": ["#shorts", "#facts"]}
+}

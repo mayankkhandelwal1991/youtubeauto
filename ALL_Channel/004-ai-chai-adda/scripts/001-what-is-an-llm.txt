@@ -1,0 +1,20 @@
+Title: What is a large language model?
+Tags: ai, llm, chatbot, how ai works
+Thumbnail: HOW CHATBOTS WORK
+Description:
+AI chatbots are built on large language models. Here is the idea in one minute.
+---
+How do AI chatbots work?
+Most AI chatbots are built on something called a large language model.
+
+Trained on text
+It learns from a huge amount of text, finding patterns in how words go together.
+
+Predicting the next word
+When you ask it something, it writes an answer piece by piece, predicting what should come next.
+
+Patterns, not a database
+It is not looking answers up in a database. That is why it can sometimes be wrong.
+
+Follow for more AI!
+Follow to understand AI, one minute a day.

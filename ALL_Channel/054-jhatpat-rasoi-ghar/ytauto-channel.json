@@ -1,0 +1,47 @@
+{
+  "title": "Jhatpat Rasoi Ghar",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "jhatpat-rasoi-ghar",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@JhatpatRasoiGhar"
+  },
+  "metadata": {
+    "description_footer": "Tasty food in five minutes.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Masala toast",
+      "Mug cake",
+      "Quick poha",
+      "Instant chutney",
+      "5-minute sandwich"
+    ],
+    "extra_instructions": "Channel: Jhatpat Rasoi Ghar. Tasty food in five minutes.",
+    "target_seconds": 40
+  }
+}

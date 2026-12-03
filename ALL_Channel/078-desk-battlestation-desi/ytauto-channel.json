@@ -1,0 +1,52 @@
+{
+  "title": "Desk Battlestation Desi",
+  "niche": "tech",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "desk-battlestation-desi",
+  "upload": {
+    "privacy": "public",
+    "category_id": "20"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "17:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@DeskBattlestationDesi"
+  },
+  "metadata": {
+    "description_footer": "A great gaming setup without spending big.",
+    "hashtags": [
+      "#shorts",
+      "#gaming",
+      "#gamer"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Refresh rate explained",
+      "Mechanical vs membrane keyboard",
+      "Do you need a gaming chair",
+      "Cable management",
+      "Upgrading RAM"
+    ],
+    "extra_instructions": "Channel: Desk Battlestation Desi. A great gaming setup without spending big.",
+    "target_seconds": 40
+  }
+}

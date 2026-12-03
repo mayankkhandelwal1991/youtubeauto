@@ -1,0 +1,52 @@
+{
+  "title": "Business History Minute",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "business-history-minute",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@BusinessHistoryMinute"
+  },
+  "metadata": {
+    "description_footer": "How famous businesses started.",
+    "hashtags": [
+      "#shorts",
+      "#money",
+      "#personalfinance"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The history of paper money",
+      "The Silk Road",
+      "How the first bank worked",
+      "The invention of the credit card",
+      "Why companies sell shares"
+    ],
+    "extra_instructions": "General education only, not investment or tax advice. Say rules can change. Channel: Business History Minute. How famous businesses started.",
+    "target_seconds": 40
+  }
+}

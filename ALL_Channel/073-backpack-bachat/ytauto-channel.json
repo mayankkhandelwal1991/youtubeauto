@@ -1,0 +1,52 @@
+{
+  "title": "Backpack Bachat",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "backpack-bachat",
+  "upload": {
+    "privacy": "public",
+    "category_id": "19"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@BackpackBachat"
+  },
+  "metadata": {
+    "description_footer": "Travel more, spend less.",
+    "hashtags": [
+      "#shorts",
+      "#travel",
+      "#india"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Book trains early",
+      "Pack light",
+      "Travel off-season",
+      "Eat where locals eat",
+      "Carry a reusable bottle"
+    ],
+    "extra_instructions": "Channel: Backpack Bachat. Travel more, spend less.",
+    "target_seconds": 40
+  }
+}

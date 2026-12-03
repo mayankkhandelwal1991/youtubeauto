@@ -1,0 +1,47 @@
+{
+  "title": "Asana Aangan",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "asana-aangan",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@AsanaAangan"
+  },
+  "metadata": {
+    "description_footer": "One yoga pose a day.",
+    "hashtags": [
+      "#shorts",
+      "#health",
+      "#fitness"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Tadasana",
+      "Balasana",
+      "Cat-cow",
+      "Deep breathing",
+      "Sun salutation basics"
+    ],
+    "extra_instructions": "Well-established, general advice only. Not medical advice; suggest seeing a doctor for problems. Channel: Asana Aangan. One yoga pose a day.",
+    "target_seconds": 40
+  }
+}

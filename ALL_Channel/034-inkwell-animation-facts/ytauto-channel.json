@@ -1,0 +1,52 @@
+{
+  "title": "Inkwell Animation Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "inkwell-animation-facts",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "22:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@InkwellAnimationFacts"
+  },
+  "metadata": {
+    "description_footer": "Fun facts about animated films.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "How many drawings in a hand-drawn film",
+      "What stop-motion is",
+      "The first fully computer-animated feature",
+      "How voice actors record",
+      "What a storyboard is"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Inkwell Animation Facts. Fun facts about animated films.",
+    "target_seconds": 40
+  }
+}

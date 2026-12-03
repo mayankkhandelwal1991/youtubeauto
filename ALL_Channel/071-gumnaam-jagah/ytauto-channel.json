@@ -1,0 +1,52 @@
+{
+  "title": "Gumnaam Jagah",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "gumnaam-jagah",
+  "upload": {
+    "privacy": "public",
+    "category_id": "19"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "07:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GumnaamJagah"
+  },
+  "metadata": {
+    "description_footer": "Lesser-known places worth a visit.",
+    "hashtags": [
+      "#shorts",
+      "#travel",
+      "#india"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Ziro Valley",
+      "Gokarna",
+      "Chopta",
+      "Majuli island",
+      "Gandikota"
+    ],
+    "extra_instructions": "Channel: Gumnaam Jagah. Lesser-known places worth a visit.",
+    "target_seconds": 40
+  }
+}

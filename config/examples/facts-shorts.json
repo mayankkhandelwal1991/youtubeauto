@@ -1,0 +1,22 @@
+{
+  "title": "Daily Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "client_secret",
+  "upload": {"privacy": "public", "playlist_id": ""},
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [{"days": "mon-fri", "time": "17:30"}, {"days": "sat,sun", "time": "10:30"}],
+    "lead_minutes": 120,
+    "catch_up_hours": 6,
+    "max_attempts": 3
+  },
+  "script": {"provider": "claude", "model": "claude-opus-5-5", "effort": "medium", "target_seconds": 40,
+             "topics": ["space", "the deep ocean", "the human body", "animals"],
+             "extra_instructions": "End every video with a question viewers can answer in the comments."},
+  "voice": {"engine": "espeak", "voice": "en-us", "speed": 1.0},
+  "video": {"watermark": "@DailyFacts", "music": "", "music_volume": 0.12},
+  "metadata": {"description_footer": "New fact every day. Subscribe so you don't miss one!",
+               "hashtags": ["#shorts", "#facts", "#didyouknow"], "extra_tags": ["daily facts"]}
+}

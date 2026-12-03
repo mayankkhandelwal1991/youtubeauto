@@ -1,0 +1,52 @@
+{
+  "title": "Ajooba Minute",
+  "niche": "history",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "ajooba-minute",
+  "upload": {
+    "privacy": "public",
+    "category_id": "19"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@AjoobaMinute"
+  },
+  "metadata": {
+    "description_footer": "The wonders of the world, one minute each.",
+    "hashtags": [
+      "#shorts",
+      "#travel",
+      "#india"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The Taj Mahal",
+      "Machu Picchu",
+      "Petra",
+      "Chichen Itza",
+      "The Colosseum"
+    ],
+    "extra_instructions": "Channel: Ajooba Minute. The wonders of the world, one minute each.",
+    "target_seconds": 40
+  }
+}

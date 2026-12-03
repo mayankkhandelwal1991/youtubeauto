@@ -1,0 +1,52 @@
+{
+  "title": "Tukbandi Tamasha",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "tukbandi-tamasha",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@TukbandiTamasha"
+  },
+  "metadata": {
+    "description_footer": "Roz ek mazedaar shayari.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Dosti par shayari",
+      "Exam par shayari",
+      "Monday par shayari",
+      "Chai par shayari",
+      "Salary par shayari"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Tukbandi Tamasha. Roz ek mazedaar shayari.",
+    "target_seconds": 40
+  }
+}

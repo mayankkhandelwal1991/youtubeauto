@@ -1,0 +1,23 @@
+Title: Write better AI prompts in 4 steps
+Tags: prompt tips, ai, chatbot, productivity
+Thumbnail: BETTER PROMPTS
+Description:
+Four things to include in a prompt to get much better answers from AI.
+---
+Better prompts in 4 steps
+Want better answers from AI? Put these four things in your prompt.
+
+1. Context
+Who you are and what the situation is.
+
+2. Goal
+What exactly you want it to do.
+
+3. Format
+How the answer should look, like a list, a table or a short email.
+
+4. An example
+If you can, show an example of what good looks like.
+
+Save this!
+Save this, and follow for an AI tip every day.

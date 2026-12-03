@@ -1,0 +1,52 @@
+{
+  "title": "Tax Basics India",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "tax-basics-india",
+  "upload": {
+    "privacy": "public",
+    "category_id": "27"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@TaxBasicsIndia"
+  },
+  "metadata": {
+    "description_footer": "Indian income tax concepts, made simple.",
+    "hashtags": [
+      "#shorts",
+      "#money",
+      "#personalfinance"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "What TDS means",
+      "What an ITR is",
+      "Old vs new tax regime: the idea",
+      "What Form 16 is",
+      "Why PAN is needed"
+    ],
+    "extra_instructions": "General education only, not investment or tax advice. Say rules can change. Channel: Tax Basics India. Indian income tax concepts, made simple.",
+    "target_seconds": 40
+  }
+}

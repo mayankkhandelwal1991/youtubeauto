@@ -1,0 +1,47 @@
+{
+  "title": "Five Rep Fitness",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "five-rep-fitness",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@FiveRepFitness"
+  },
+  "metadata": {
+    "description_footer": "Five-minute workouts, no gym needed.",
+    "hashtags": [
+      "#shorts",
+      "#health",
+      "#fitness"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "5-minute full body",
+      "Desk stretches",
+      "Beginner core",
+      "Morning mobility",
+      "Stair workout"
+    ],
+    "extra_instructions": "Well-established, general advice only. Not medical advice; suggest seeing a doctor for problems. Channel: Five Rep Fitness. Five-minute workouts, no gym needed.",
+    "target_seconds": 40
+  }
+}

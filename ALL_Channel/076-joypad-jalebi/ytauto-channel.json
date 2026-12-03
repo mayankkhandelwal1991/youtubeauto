@@ -1,0 +1,52 @@
+{
+  "title": "Joypad Jalebi",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "joypad-jalebi",
+  "upload": {
+    "privacy": "public",
+    "category_id": "20"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "14:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@JoypadJalebi"
+  },
+  "metadata": {
+    "description_footer": "One gaming fact every day.",
+    "hashtags": [
+      "#shorts",
+      "#gaming",
+      "#gamer"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The first video game",
+      "Why consoles have generations",
+      "What frame rate means",
+      "The first home console",
+      "How game save files work"
+    ],
+    "extra_instructions": "Channel: Joypad Jalebi. One gaming fact every day.",
+    "target_seconds": 40
+  }
+}

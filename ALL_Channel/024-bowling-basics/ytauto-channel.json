@@ -1,0 +1,52 @@
+{
+  "title": "Bowling Basics",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "bowling-basics",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@BowlingBasics"
+  },
+  "metadata": {
+    "description_footer": "Learn to bowl better, one tip a day.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "How to hold the ball for swing",
+      "Off spin vs leg spin",
+      "A smooth run-up",
+      "Why bowlers aim for the top of off stump",
+      "What a yorker is"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Bowling Basics. Learn to bowl better, one tip a day.",
+    "target_seconds": 40
+  }
+}

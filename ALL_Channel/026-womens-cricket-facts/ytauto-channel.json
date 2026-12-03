@@ -1,0 +1,52 @@
+{
+  "title": "Women's Cricket Facts",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "womens-cricket-facts",
+  "upload": {
+    "privacy": "public",
+    "category_id": "17"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@WomensCricketFacts"
+  },
+  "metadata": {
+    "description_footer": "The stars and story of women's cricket.",
+    "hashtags": [
+      "#shorts",
+      "#cricket",
+      "#cricketfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "The first women's Test match",
+      "The first Women's World Cup",
+      "Famous women's cricket captains",
+      "How the women's game has grown",
+      "Records in women's T20"
+    ],
+    "extra_instructions": "Only well-known, verifiable facts and records; say \"as of\" a year for records that can change. Channel: Women's Cricket Facts. The stars and story of women's cricket.",
+    "target_seconds": 40
+  }
+}

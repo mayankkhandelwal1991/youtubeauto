@@ -1,0 +1,47 @@
+{
+  "title": "Stage Fright Diaries",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "stage-fright-diaries",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@StageFrightDiaries"
+  },
+  "metadata": {
+    "description_footer": "Stand-up sets from the open mic circuit.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "First open mic set",
+      "Joke that worked",
+      "Joke that bombed",
+      "Crowd work moment",
+      "Preparing a 5-minute set"
+    ],
+    "extra_instructions": "Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Stage Fright Diaries. Stand-up sets from the open mic circuit.",
+    "target_seconds": 40
+  }
+}

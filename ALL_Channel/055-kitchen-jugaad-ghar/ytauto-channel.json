@@ -1,0 +1,52 @@
+{
+  "title": "Kitchen Jugaad Ghar",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "kitchen-jugaad-ghar",
+  "upload": {
+    "privacy": "public",
+    "category_id": "26"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "19:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@KitchenJugaadGhar"
+  },
+  "metadata": {
+    "description_footer": "One kitchen trick a day.",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#recipe"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Keep coriander fresh longer",
+      "Peel garlic faster",
+      "Stop rice sticking",
+      "Clean a microwave with lemon",
+      "Store onions and potatoes apart"
+    ],
+    "extra_instructions": "Channel: Kitchen Jugaad Ghar. One kitchen trick a day.",
+    "target_seconds": 40
+  }
+}

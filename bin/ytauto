@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs ytauto with the project's virtualenv, from anywhere (cron included).
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$DIR" && exec "$DIR/.venv/bin/python" -m ytauto "$@"

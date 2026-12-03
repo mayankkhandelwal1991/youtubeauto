@@ -1,0 +1,52 @@
+{
+  "title": "Comedy Writing Tips",
+  "niche": "facts",
+  "format": "shorts",
+  "language": "en",
+  "oauth_client": "comedy-writing-tips",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "11:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "en",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@ComedyWritingTips"
+  },
+  "metadata": {
+    "description_footer": "How to write jokes, one tip a day.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Setup and punchline",
+      "The rule of three",
+      "Finding jokes in daily life",
+      "Open mic tips",
+      "Handling a joke that fails"
+    ],
+    "extra_instructions": "Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Comedy Writing Tips. How to write jokes, one tip a day.",
+    "target_seconds": 40
+  }
+}

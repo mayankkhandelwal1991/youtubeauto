@@ -1,0 +1,20 @@
+Title: What the padlock in your browser really means
+Tags: https, internet safety, browser, security
+Thumbnail: PADLOCK = SAFE?
+Description:
+The padlock means the connection is encrypted, not that the website is honest.
+---
+Does the padlock mean safe?
+That little padlock next to a website address. Does it mean the site is safe?
+
+It means encrypted
+It means HTTPS: your connection to the site is encrypted, so others cannot read it on the way.
+
+Not that it is honest
+But scam sites can have a padlock too. It does not tell you who runs the site.
+
+Check the address
+Always check the spelling of the address before you type a password.
+
+Follow for more tips!
+Follow for a tech tip every day.

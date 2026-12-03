@@ -1,0 +1,4 @@
+{
+  "quota": {"daily_limit": 10000, "costs": {"videos.insert": 1600, "thumbnails.set": 50, "playlistItems.insert": 50}},
+  "quota_limits": {"client_secret": 10000}
+}

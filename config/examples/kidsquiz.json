@@ -1,0 +1,50 @@
+{
+  "title": "Kids Game Quiz",
+  "_note": "Uploads blocked on purpose: do not post to the kidsQuiz channel from ytauto.",
+  "enabled": false,
+  "upload": {
+    "blocked": true
+  },
+  "niche": "kids_education",
+  "renderer": "kidsquiz",
+  "format": "shorts",
+  "oauth_client": "client_secret",
+  "metadata": {
+    "template": "kidsquiz"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "mon-fri",
+        "time": "17:30"
+      },
+      {
+        "days": "sat,sun",
+        "time": "10:30"
+      }
+    ]
+  },
+  "kidsquiz": {
+    "root": "/var/www/html/mayank/MK/kidsQuiz",
+    "cats": [
+      "gk",
+      "animals",
+      "science",
+      "space",
+      "english",
+      "riddles",
+      "geography",
+      "humanbody"
+    ],
+    "levels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      0
+    ],
+    "music": "pop"
+  }
+}

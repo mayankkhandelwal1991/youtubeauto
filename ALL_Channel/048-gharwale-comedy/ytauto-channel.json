@@ -1,0 +1,52 @@
+{
+  "title": "Gharwale Comedy",
+  "niche": "entertainment",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "gharwale-comedy",
+  "upload": {
+    "privacy": "public",
+    "category_id": "23"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "08:30"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@GharwaleComedy"
+  },
+  "metadata": {
+    "description_footer": "Har ghar ki comedy.",
+    "hashtags": [
+      "#shorts",
+      "#comedy",
+      "#funny"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Mummy ka \"ek minute\"",
+      "Papa aur AC ka remote",
+      "Rishtedaar ka \"beta kya karte ho\"",
+      "Ghar ka WiFi password",
+      "Shaadi mein khaana"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Clean, family-friendly humour. No real people, no insults about religion, caste, gender or region. Channel: Gharwale Comedy. Har ghar ki comedy.",
+    "target_seconds": 40
+  }
+}

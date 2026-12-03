@@ -1,0 +1,52 @@
+{
+  "title": "Cinema Ka Itihaas",
+  "niche": "history",
+  "format": "shorts",
+  "language": "hi",
+  "oauth_client": "cinema-ka-itihaas",
+  "upload": {
+    "privacy": "public",
+    "category_id": "1"
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "slots": [
+      {
+        "days": "daily",
+        "time": "10:00"
+      }
+    ],
+    "lead_minutes": 120,
+    "catch_up_hours": 12,
+    "max_attempts": 3
+  },
+  "voice": {
+    "engine": "gtts",
+    "voice": "hi",
+    "accent": "co.in",
+    "speed": 1.0
+  },
+  "video": {
+    "watermark": "@CinemaKaItihaas"
+  },
+  "metadata": {
+    "description_footer": "Bharatiya cinema ki kahani.",
+    "hashtags": [
+      "#shorts",
+      "#movies",
+      "#filmfacts"
+    ]
+  },
+  "script": {
+    "provider": "claude",
+    "topics": [
+      "Dadasaheb Phalke aur pehli Indian film",
+      "Pehli bolti film Alam Ara",
+      "Colour filmon ka aana",
+      "Dadasaheb Phalke Award kya hai",
+      "Multiplex ka daur"
+    ],
+    "extra_instructions": "Write everything in Hinglish: Hindi in Roman (English) letters, simple everyday words, the way people talk. No Devanagari script. Only well-known, verifiable facts. No spoilers. No copyrighted dialogue or lyrics. Channel: Cinema Ka Itihaas. Bharatiya cinema ki kahani.",
+    "target_seconds": 40
+  }
+}
